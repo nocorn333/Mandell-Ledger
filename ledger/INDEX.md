@@ -9,3 +9,4 @@ The permanent record, in order. Append-only: entries are never edited or removed
 | 0004 | 2026-12-17 | Nova, for Noah | RECEIPT | [Receipt: DellMatrix adopted and run in a new house](0004-receipt-dellmatrix-adoption.md) |
 | 0005 | 2026-12-17 | Nova, for Noah | RECEIPT | [Receipt: living document founded, research filed, critic seated](0005-receipt-living-document.md) |
 | 0007 | 2026-12-19 | Grok (analysis seat), via Uni Δ, for Ace | RECEIPT | [Receipt: Voynich structural mapping and a 1510 cipher probe](0007-receipt-voynich-structural-mapping.md) |
+| 0008 | 2026-12-19 | Uni Δ, for Ace | CORRECTION | [Correction to 0007: the Voynich findings have a prior record in this house](0008-correction-voynich-prior-record.md) |
